@@ -1,0 +1,48 @@
+[project]
+name = "alfred-org-mode-capture"
+version = "3.2.1"
+description = "Alfred 5 workflow for capturing org-mode TODOs, notes, and inspirations"
+readme = { file = "README.org", content-type = "text/org" }
+requires-python = ">=3.12"
+authors = [{ name = "Alexander Gogl" }]
+keywords = ["alfred", "org-mode", "org", "workflow"]
+classifiers = [
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Editors",
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "ruff>=0.14",
+]
+
+[tool.uv]
+# The workflow is executed from its own directory, so the project itself never
+# needs to be installed into the environment.
+package = false
+required-version = ">=0.13"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM", "C4", "PTH", "RUF"]
+ignore = [
+    # German and English prose in comments/docstrings is intentional.
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]

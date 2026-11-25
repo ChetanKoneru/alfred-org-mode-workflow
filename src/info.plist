@@ -6,55 +6,128 @@
 	<string>ago.alfred-todo-to-orgmode</string>
 	<key>connections</key>
 	<dict>
-		<key>0CBAD592-FA38-441B-977C-7CF0489F909B</key>
+		<key>1537E879-143F-4041-A729-E2DAC2778093</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>ED716DC1-030F-4216-875E-A795905D6B18</string>
+				<string>54350FFE-03E0-4E41-B082-840EC46A1C59</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
+				<key>vitoclose</key>
+				<false/>
 			</dict>
 		</array>
-		<key>2C99F6F1-EF16-4CF1-9762-5D05A1FFAA4D</key>
+		<key>193C870C-CF4F-48D0-914D-E5C211044E7F</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>0CBAD592-FA38-441B-977C-7CF0489F909B</string>
+				<string>E6ACCFE7-D169-4C14-ACE9-AADC95C2BC2F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
+				<key>vitoclose</key>
+				<false/>
 			</dict>
 		</array>
-		<key>BDE1908D-A596-4E64-8EC9-E0B45830589C</key>
+		<key>203FAA74-BD99-4286-9A53-C166DC43D7C2</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>13734DD2-23C2-489A-9D4B-8638EFF5CEFB</string>
+				<string>2A47F17C-20F2-439B-BFD4-7BB3603D5840</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
+				<key>vitoclose</key>
+				<false/>
 			</dict>
 		</array>
-		<key>CE3708AA-1D2C-4DA9-8AE8-7AB93F64FC30</key>
+		<key>4E6D33B1-655A-4ABB-BA4C-F65EFE9CB44B</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>BDE1908D-A596-4E64-8EC9-E0B45830589C</string>
+				<string>3979E40F-C8E0-4736-91E6-EBAB891E4B81</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>CE89D9D3-5DCC-4C5A-B4CC-F2AA48E8B2E9</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>1537E879-143F-4041-A729-E2DAC2778093</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D2503E7B-4999-4C88-A9B8-608E89260D03</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4E6D33B1-655A-4ABB-BA4C-F65EFE9CB44B</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>E6ACCFE7-D169-4C14-ACE9-AADC95C2BC2F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8357E438-EAB5-406C-BCE1-17C0BB724A98</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>9DF12514-97BE-495F-80C0-6874A29C7158</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4B96C9BA-677F-4E98-9F36-BADACC3B4239</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>4B96C9BA-677F-4E98-9F36-BADACC3B4239</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>FBA19C62-C860-4510-A1C2-58AF55C5C32A</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
 			</dict>
 		</array>
 	</dict>
 	<key>createdby</key>
 	<string>Alexander Gogl</string>
 	<key>description</key>
-	<string>Create orgmode todos or headlines from todo and note strings.</string>
+	<string>Capture TODOs, notes, and inspirations in org-mode files from Alfred 5, including dynamic org-capture templates.</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
@@ -64,27 +137,31 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>lastpathcomponent</key>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
 				<false/>
-				<key>onlyshowifquerypopulated</key>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>leftcursor</key>
 				<false/>
-				<key>output</key>
-				<integer>1</integer>
-				<key>removeextension</key>
-				<false/>
-				<key>sticky</key>
-				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>TODO</string>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
+			<string>alfred.workflow.trigger.hotkey</string>
 			<key>uid</key>
-			<string>ED716DC1-030F-4216-875E-A795905D6B18</string>
+			<string>203FAA74-BD99-4286-9A53-C166DC43D7C2</string>
 			<key>version</key>
-			<integer>0</integer>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -92,32 +169,22 @@
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
-				<integer>68</integer>
+				<integer>102</integer>
 				<key>script</key>
-				<string>from orgmode_entry import OrgmodeEntry
-
-entry = """{query}"""
-org = OrgmodeEntry()
-# Use an absolute path
-org.inbox_file = '/Users/Alex/Documents/Planung/Planning/Inbox.org'
-org.delimiter = ':: '
-org.add_creation_date = True  # enable to add a creation date
-org.replace_relative_dates = True  # enable to convert relative dates into orgmode dates
-
-entry = 'TODO ' + entry
-
-message = org.add_entry(entry)
-
-print(message)</string>
+				<string>/usr/local/bin/emacsclient -ne "(algo-func-make-capture-frame)"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
 				<key>type</key>
-				<integer>3</integer>
+				<integer>0</integer>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.action.script</string>
 			<key>uid</key>
-			<string>0CBAD592-FA38-441B-977C-7CF0489F909B</string>
+			<string>2A47F17C-20F2-439B-BFD4-7BB3603D5840</string>
 			<key>version</key>
-			<integer>0</integer>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -127,7 +194,7 @@ print(message)</string>
 				<key>keyword</key>
 				<string>todo</string>
 				<key>subtext</key>
-				<string>Add a Todo to org's Inbox</string>
+				<string>Add a TODO to your org inbox</string>
 				<key>text</key>
 				<string>Todo</string>
 				<key>withspace</key>
@@ -136,9 +203,32 @@ print(message)</string>
 			<key>type</key>
 			<string>alfred.workflow.input.keyword</string>
 			<key>uid</key>
-			<string>2C99F6F1-EF16-4CF1-9762-5D05A1FFAA4D</string>
+			<string>CE89D9D3-5DCC-4C5A-B4CC-F2AA48E8B2E9</string>
 			<key>version</key>
-			<integer>0</integer>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/run-todo.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>1537E879-143F-4041-A729-E2DAC2778093</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -147,55 +237,19 @@ print(message)</string>
 				<false/>
 				<key>onlyshowifquerypopulated</key>
 				<false/>
-				<key>output</key>
-				<integer>1</integer>
 				<key>removeextension</key>
-				<false/>
-				<key>sticky</key>
 				<false/>
 				<key>text</key>
 				<string>{query}</string>
 				<key>title</key>
-				<string>Note</string>
+				<string>TODO</string>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.output.notification</string>
 			<key>uid</key>
-			<string>13734DD2-23C2-489A-9D4B-8638EFF5CEFB</string>
+			<string>54350FFE-03E0-4E41-B082-840EC46A1C59</string>
 			<key>version</key>
-			<integer>0</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>68</integer>
-				<key>script</key>
-				<string>from orgmode_entry import OrgmodeEntry
-
-entry = """{query}"""
-org = OrgmodeEntry()
-# Use an absolute path
-org.inbox_file = '/Users/Alex/Documents/Planung/Planning/Inbox.org'
-org.delimiter = ':: '
-org.add_creation_date = True  # enable to add a creation date
-org.replace_relative_dates = True  # enable to convert relative dates into orgmode dates
-
-message = org.add_entry(entry)
-
-print(message)
-</string>
-				<key>type</key>
-				<integer>3</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>BDE1908D-A596-4E64-8EC9-E0B45830589C</string>
-			<key>version</key>
-			<integer>0</integer>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -205,7 +259,7 @@ print(message)
 				<key>keyword</key>
 				<string>note</string>
 				<key>subtext</key>
-				<string>Add a Note to org's Inbox</string>
+				<string>Add a note to your org inbox</string>
 				<key>text</key>
 				<string>Note</string>
 				<key>withspace</key>
@@ -214,47 +268,801 @@ print(message)
 			<key>type</key>
 			<string>alfred.workflow.input.keyword</string>
 			<key>uid</key>
-			<string>CE3708AA-1D2C-4DA9-8AE8-7AB93F64FC30</string>
+			<string>D2503E7B-4999-4C88-A9B8-608E89260D03</string>
 			<key>version</key>
-			<integer>0</integer>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/run-note.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>4E6D33B1-655A-4ABB-BA4C-F65EFE9CB44B</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Note</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>3979E40F-C8E0-4736-91E6-EBAB891E4B81</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>insp</string>
+				<key>subtext</key>
+				<string>Add an inspiration to your design research inbox</string>
+				<key>text</key>
+				<string>Add inspiration</string>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>193C870C-CF4F-48D0-914D-E5C211044E7F</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/run-inspiration.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>E6ACCFE7-D169-4C14-ACE9-AADC95C2BC2F</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Inspiration</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>8357E438-EAB5-406C-BCE1-17C0BB724A98</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>oc</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Reading org-capture templates…</string>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/filter-templates.sh</string>
+				<key>skipuniversalaction</key>
+				<true/>
+				<key>subtext</key>
+				<string>Capture with an org-capture template</string>
+				<key>title</key>
+				<string>Org capture</string>
+				<key>type</key>
+				<integer>8</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>9DF12514-97BE-495F-80C0-6874A29C7158</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/emacs-capture.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>4B96C9BA-677F-4E98-9F36-BADACC3B4239</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Org capture</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>FBA19C62-C860-4510-A1C2-58AF55C5C32A</string>
+			<key>version</key>
+			<integer>1</integer>
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>See https://github.com/alexandergogl/alfred-org-mode-workflow.</string>
+	<string>Requires Alfred 5 with the Powerpack, uv, and (for dynamic capture) a running Emacs server.
+
+Append a TODO, note, or inspiration to your org-mode files with the todo, note, and insp keywords. If a static inbox is blank, the static keyword falls back to the matching org-capture template.
+
+Type oc followed by a space to list the templates from org-capture-templates. Selecting a template sends the text to org-capture in Emacs. Start the Emacs server with M-x server-start if it is not already running.
+
+The first run creates a Python environment with uv. Python 3.12 or newer is required; the default is 3.15.
+
+See https://github.com/alexandergogl/alfred-org-mode-workflow.</string>
 	<key>uidata</key>
 	<dict>
-		<key>0CBAD592-FA38-441B-977C-7CF0489F909B</key>
+		<key>1537E879-143F-4041-A729-E2DAC2778093</key>
 		<dict>
+			<key>xpos</key>
+			<real>290.0</real>
 			<key>ypos</key>
-			<real>40</real>
+			<real>290.0</real>
 		</dict>
-		<key>13734DD2-23C2-489A-9D4B-8638EFF5CEFB</key>
+		<key>193C870C-CF4F-48D0-914D-E5C211044E7F</key>
 		<dict>
+			<key>xpos</key>
+			<real>95.0</real>
 			<key>ypos</key>
-			<real>130</real>
+			<real>545.0</real>
 		</dict>
-		<key>2C99F6F1-EF16-4CF1-9762-5D05A1FFAA4D</key>
+		<key>203FAA74-BD99-4286-9A53-C166DC43D7C2</key>
 		<dict>
+			<key>xpos</key>
+			<real>85.0</real>
 			<key>ypos</key>
-			<real>60</real>
+			<real>90.0</real>
 		</dict>
-		<key>BDE1908D-A596-4E64-8EC9-E0B45830589C</key>
+		<key>2A47F17C-20F2-439B-BFD4-7BB3603D5840</key>
 		<dict>
+			<key>xpos</key>
+			<real>260.0</real>
 			<key>ypos</key>
-			<real>160</real>
+			<real>90.0</real>
 		</dict>
-		<key>CE3708AA-1D2C-4DA9-8AE8-7AB93F64FC30</key>
+		<key>3979E40F-C8E0-4736-91E6-EBAB891E4B81</key>
 		<dict>
+			<key>xpos</key>
+			<real>455.0</real>
 			<key>ypos</key>
-			<real>180</real>
+			<real>410.0</real>
 		</dict>
-		<key>ED716DC1-030F-4216-875E-A795905D6B18</key>
+		<key>4E6D33B1-655A-4ABB-BA4C-F65EFE9CB44B</key>
 		<dict>
+			<key>xpos</key>
+			<real>290.0</real>
 			<key>ypos</key>
-			<real>10</real>
+			<real>410.0</real>
+		</dict>
+		<key>54350FFE-03E0-4E41-B082-840EC46A1C59</key>
+		<dict>
+			<key>xpos</key>
+			<real>455.0</real>
+			<key>ypos</key>
+			<real>290.0</real>
+		</dict>
+		<key>8357E438-EAB5-406C-BCE1-17C0BB724A98</key>
+		<dict>
+			<key>xpos</key>
+			<real>455.0</real>
+			<key>ypos</key>
+			<real>545.0</real>
+		</dict>
+		<key>CE89D9D3-5DCC-4C5A-B4CC-F2AA48E8B2E9</key>
+		<dict>
+			<key>xpos</key>
+			<real>85.0</real>
+			<key>ypos</key>
+			<real>290.0</real>
+		</dict>
+		<key>D2503E7B-4999-4C88-A9B8-608E89260D03</key>
+		<dict>
+			<key>xpos</key>
+			<real>85.0</real>
+			<key>ypos</key>
+			<real>410.0</real>
+		</dict>
+		<key>E6ACCFE7-D169-4C14-ACE9-AADC95C2BC2F</key>
+		<dict>
+			<key>xpos</key>
+			<real>295.0</real>
+			<key>ypos</key>
+			<real>545.0</real>
+		</dict>
+		<key>9DF12514-97BE-495F-80C0-6874A29C7158</key>
+		<dict>
+			<key>xpos</key>
+			<integer>85</integer>
+			<key>ypos</key>
+			<integer>675</integer>
+		</dict>
+		<key>4B96C9BA-677F-4E98-9F36-BADACC3B4239</key>
+		<dict>
+			<key>xpos</key>
+			<integer>305</integer>
+			<key>ypos</key>
+			<integer>675</integer>
+		</dict>
+		<key>FBA19C62-C860-4510-A1C2-58AF55C5C32A</key>
+		<dict>
+			<key>xpos</key>
+			<integer>525</integer>
+			<key>ypos</key>
+			<integer>675</integer>
 		</dict>
 	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>label</key>
+			<string>Python version</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>3.15</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Python version managed by uv. Must be 3.12 or newer.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>python_version</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Emacsclient path</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>/opt/homebrew/bin/emacsclient</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Path to emacsclient. Leave empty to auto-detect.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>emacsclient_path</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Emacs server name</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional emacsclient --socket-name value.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>emacs_server_name</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Template cache seconds</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>60</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>How long to cache org-capture templates before querying Emacs again. Set 0 to always query.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>org_capture_cache_seconds</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Delimiter</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>::</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Text separating the heading from the body.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>delimiter</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>TODOs inbox (static)</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>filtermode</key>
+				<integer>2</integer>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Used by the static todo keyword. If blank, it falls back to org-capture template key t; Delimiter still splits title/body.</string>
+			<key>type</key>
+			<string>filepicker</string>
+			<key>variable</key>
+			<string>todos_inbox</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>TODOs heading level</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>1</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Nesting level of added TODOs (1 = top-level heading).</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>todos_heading_level</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Notes inbox (static)</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>filtermode</key>
+				<integer>2</integer>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Used by the static note keyword. If blank, it falls back to org-capture template key n; Delimiter still splits title/body.</string>
+			<key>type</key>
+			<string>filepicker</string>
+			<key>variable</key>
+			<string>notes_inbox</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Notes heading level</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>1</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Nesting level of added notes (1 = top-level heading).</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>notes_heading_level</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Inspirations inbox (static)</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>filtermode</key>
+				<integer>2</integer>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Used by the static insp keyword. If blank, it falls back to org-capture template key i; Delimiter still splits title/body.</string>
+			<key>type</key>
+			<string>filepicker</string>
+			<key>variable</key>
+			<string>inspirations_inbox</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Inspiration notes heading level</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>1</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Nesting level of added inspiration notes (1 = top-level heading).</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>inspirations_heading_level</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Add creation date</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Add a creation date as a property to the heading.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>add_creation_date</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Replace relative dates</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Replace relative dates like today, heute, or monday with org-mode timestamps.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>replace_relative_dates</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Replace absolute dates</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Replace absolute dates like 01.10 15:00 with org-mode timestamps.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>replace_absolute_dates</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Use priority tags</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Replace priority symbols like #b with [#B].</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>use_priority_tags</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Priority tag</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>#</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Tag used to create org-mode priorities like #a =&gt; [#A].</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>priority_tag</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Convert scheduled dates</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Convert a schedule pattern into an org scheduled date like S:today =&gt; SCHEDULED: &lt;2026-11-24 Tue&gt;.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>convert_scheduled</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Scheduled pattern</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>S:</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Shorthand used to create an org-mode SCHEDULED keyword.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>scheduled_pattern</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Convert deadlines</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Convert a deadline pattern into an org deadline like DL:tomorrow =&gt; DEADLINE: &lt;2026-11-25 Wed&gt;.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>convert_deadlines</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Deadline pattern</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>DL:</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Shorthand used to create an org-mode DEADLINE keyword.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>deadline_pattern</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Smart line break</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Convert a line-break pattern like two consecutive spaces into a line break.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>smart_line_break</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Line break pattern</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>\s\s</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>Regular expression replaced with a line break.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>line_break_pattern</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Cleanup spaces</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string></string>
+			</dict>
+			<key>description</key>
+			<string>Clean up double, leading, and trailing spaces in the body.</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>cleanup_spaces</string>
+		</dict>
+	</array>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>3.2.1</string>
 	<key>webaddress</key>
-	<string>http://issuu.com/alex.gogl</string>
+	<string>https://github.com/alexandergogl/alfred-org-mode-workflow</string>
 </dict>
 </plist>

@@ -1,1 +1,9 @@
 .DS_Store
+.venv/
+.build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+prefs.plist
