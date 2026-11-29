@@ -1,4 +1,4 @@
-# An org-mode-capture workflow for Alfred 5
+# An org-mode capture and agenda workflow for Alfred 5
 
 Append a todo, note, or inspiration to an org-mode file with a short and convenient command in [[https://www.alfredapp.com/][Alfred 5]]. The workflow requires Alfred's Powerpack and [[https://docs.astral.sh/uv/][uv]].
 
@@ -55,7 +55,7 @@ By default, the date of creation is added as a property drawer (you can disable 
 - Alfred 5 with the Powerpack.
 - [[https://docs.astral.sh/uv/][uv]] 0.13 or newer, installed and available on ~PATH~. The workflow also looks in =~/.local/bin=, =/opt/homebrew/bin=, =/usr/local/bin=, and common mise/asdf shim directories.
 - Python 3.12 or newer. Python is managed by uv: the default is 3.15 and uv downloads it on first use if necessary.
-- For the dynamic ~oc~ keyword: Emacs with a running server (~M-x server-start~, or ~(server-start)~ in your init file). The static ~todo~, ~note~, and ~insp~ keywords need Emacs only when their inbox is left blank, because they then fall back to the matching org-capture template.
+- For the dynamic ~oc~ and ~oa~ keywords: Emacs with a running server (~M-x server-start~, or ~(server-start)~ in your init file). The static ~todo~, ~note~, and ~insp~ keywords need Emacs only when their inbox is left blank, because they then fall back to the matching org-capture template.
 
 * Installation and customising variables
 
@@ -83,6 +83,22 @@ The ~oc~ keyword reads ~org-capture-templates~ from a running Emacs server with 
 
 Alfred does not allow workflows to add or remove workflow objects at runtime. The supported dynamic mechanism is a Script Filter: the ~oc~ keyword is a fixed Script Filter whose items are generated from ~org-capture-templates~ every time it runs.
 
+* Org agenda
+
+Type ~oa~ followed by a space to list agenda views from your running Emacs server. Select a view to open it in a dedicated, reusable Emacs frame.
+
+- Built-in views include the agenda (~a~), all TODOs (~t~), tag matching (~m~), and search (~s~). Views that need input prompt in Emacs.
+- Your ~org-agenda-custom-commands~ appear automatically, including commands with multiple-character keys. Prefix groups are omitted; custom commands override built-in keys.
+- Filter by command key or description, for example ~oa t~ or ~oa work~. Select ~Org agenda dispatcher~ to choose a command inside Emacs.
+- Alfred opens a separate agenda buffer with sticky-buffer reuse disabled for the launch. Refreshing (~g~ or ~r~) keeps that buffer and its agenda state separate. Your global sticky setting is unchanged.
+- Agenda files and view settings come from Emacs (~org-agenda-files~ and ~org-agenda-custom-commands~); no duplicate configuration is needed in Alfred.
+- Custom display settings such as ~org-agenda-window-setup~ are overridden inside the Alfred agenda frame to keep the view there.
+- In the agenda buffer, ~q~ or ~Q~ quits and closes its Alfred frame. Other Emacs frames retain their usual quit behavior. In column view, the first quit exits columns.
+- Commands are cached separately from capture templates for ~org_agenda_cache_seconds~ (default 60). An empty ~oa ~ invocation refreshes the list; a stale list is shown with a warning if Emacs is unavailable. Set the cache lifetime to ~0~ to always refresh.
+- Emacs must already have a running server and support creating graphical frames. Requests return to Alfred before interactive prompts finish; later errors appear in Emacs's ~*Messages*~ buffer.
+
+This integration is inspired by [[https://tomasfarias.dev/articles/org-capture-and-org-agenda-shell-commands/][Tomás Farías's shell-command approach to org-capture and org-agenda]].
+
 * Upgrading from version 2.x
 
 Version 3 replaces the old ~Python path~ setting with uv-managed Python. Install uv, import the new workflow, and check the Python version and inbox paths in ~Configure Workflow...~. Alfred keeps existing values for variables whose names did not change.
@@ -94,6 +110,7 @@ Version 3 replaces the old ~Python path~ setting with uv-managed Python. Install
 | ~python_version~              | ~3.15~  | Python version managed by uv. Must be 3.12 or newer.               |
 | ~emacsclient_path~            |         | Path to ~emacsclient~. Leave empty to auto-detect.                 |
 | ~emacs_server_name~           |         | Optional ~emacsclient --socket-name~ value.                        |
+| ~org_agenda_cache_seconds~    | ~60~    | Agenda command cache lifetime in seconds; ~0~ always queries Emacs. |
 | ~org_capture_cache_seconds~   | ~60~    | Template cache lifetime in seconds. Set ~0~ to always query Emacs. |
 | ~delimiter~                   | ~::~    | Separates the heading from the body.                               |
 | ~todos_inbox~                 |         | org-mode file for TODOs.                                           |
@@ -128,11 +145,19 @@ uv run pytest
 uv run ruff check .
 uv run ruff format --check .
 
+# Run agenda Elisp tests using the running Emacs server (does not exit Emacs)
+emacsclient --eval "(progn
+  (load \"$PWD/tests/test_org_agenda_alfred.el\" nil t)
+  (ert-run-tests-batch \"^org-agenda-alfred-test-\"))"
+
 # Run the capture command directly (settings come from environment variables)
 todos_inbox=~/inbox.org ./scripts/run-dev.sh todo 'Buy milk:: tomorrow'
 
 # Print the dynamic org-capture template list as Alfred JSON
 ./src/scripts/filter-templates.sh 'Buy milk'
+
+# Print agenda commands as Alfred JSON
+./src/scripts/filter-agenda.sh 'work'
 
 # Build the distributable Alfred workflow
 ./scripts/build-workflow.sh
@@ -145,7 +170,7 @@ writes ~org-mode-capture.alfredworkflow~.
 * Project layout
 
 - ~src/org_mode_capture/~ — Python package used by the workflow.
-- ~src/emacs/~ — Emacs Lisp helper for exporting templates and opening captures.
+- ~src/emacs/~ — Emacs Lisp helpers for capture templates and agenda views.
 - ~src/scripts/~ — Alfred entry points; ~run.sh~ bootstraps uv.
 - ~src/info.plist~ — Alfred 5 workflow definition and user configuration.
 - ~pyproject.toml~ / ~uv.lock~ — uv project metadata and locked development dependencies.
@@ -154,6 +179,8 @@ writes ~org-mode-capture.alfredworkflow~.
 - ~scripts/build-workflow.sh~ — packaging script.
 
 * Troubleshooting
+
+- If ~oa~ cannot read commands, check the running Emacs server and ~Emacsclient path~ / ~emacs_server_name~ settings, shared with ~oc~. Delete ~org-agenda-commands.json~ from Alfred's workflow cache to clear cached commands.
 
 - Enable Alfred's debugging mode to see the workflow's stderr output.
 - If the workflow reports that ~uv~ is missing, install it with ~brew install uv~ and check that it is on ~PATH~.
