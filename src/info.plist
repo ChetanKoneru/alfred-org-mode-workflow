@@ -123,11 +123,37 @@
 				<false/>
 			</dict>
 		</array>
+		<key>B715477A-3886-44B6-9024-83C2F96A1B71</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>F551A419-F8F8-4930-BC27-581A1963DE22</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>F551A419-F8F8-4930-BC27-581A1963DE22</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>6C379E5A-1F77-49BC-9815-11F9237F3EE3</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 	</dict>
 	<key>createdby</key>
 	<string>Alexander Gogl</string>
 	<key>description</key>
-	<string>Capture TODOs, notes, and inspirations in org-mode files from Alfred 5, including dynamic org-capture templates.</string>
+	<string>Capture TODOs, notes, and inspirations in org-mode files from Alfred 5, including dynamic org-capture templates. Open built-in and custom org-agenda views with oa.</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
@@ -476,6 +502,101 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>oa</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Reading org-agenda commands…</string>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/filter-agenda.sh</string>
+				<key>skipuniversalaction</key>
+				<true/>
+				<key>subtext</key>
+				<string>Open an org-agenda view</string>
+				<key>title</key>
+				<string>Org agenda</string>
+				<key>type</key>
+				<integer>8</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>B715477A-3886-44B6-9024-83C2F96A1B71</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>./scripts/emacs-agenda.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>F551A419-F8F8-4930-BC27-581A1963DE22</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Org agenda</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>6C379E5A-1F77-49BC-9815-11F9237F3EE3</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 	</array>
 	<key>readme</key>
 	<string>Requires Alfred 5 with the Powerpack, uv, and (for dynamic capture) a running Emacs server.
@@ -586,6 +707,27 @@ See https://github.com/alexandergogl/alfred-org-mode-workflow.</string>
 			<integer>525</integer>
 			<key>ypos</key>
 			<integer>675</integer>
+		</dict>
+		<key>B715477A-3886-44B6-9024-83C2F96A1B71</key>
+		<dict>
+			<key>xpos</key>
+			<integer>85</integer>
+			<key>ypos</key>
+			<integer>815</integer>
+		</dict>
+		<key>F551A419-F8F8-4930-BC27-581A1963DE22</key>
+		<dict>
+			<key>xpos</key>
+			<integer>305</integer>
+			<key>ypos</key>
+			<integer>815</integer>
+		</dict>
+		<key>6C379E5A-1F77-49BC-9815-11F9237F3EE3</key>
+		<dict>
+			<key>xpos</key>
+			<integer>525</integer>
+			<key>ypos</key>
+			<integer>815</integer>
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
@@ -1056,6 +1198,27 @@ See https://github.com/alexandergogl/alfred-org-mode-workflow.</string>
 			<string>checkbox</string>
 			<key>variable</key>
 			<string>cleanup_spaces</string>
+		</dict>
+		<dict>
+			<key>label</key>
+			<string>Agenda cache seconds</string>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>60</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>How long to cache agenda commands from Emacs. Set 0 to always refresh.</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>org_agenda_cache_seconds</string>
 		</dict>
 	</array>
 	<key>variablesdontexport</key>
