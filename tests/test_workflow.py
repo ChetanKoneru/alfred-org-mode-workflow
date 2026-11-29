@@ -39,7 +39,9 @@ def test_dynamic_capture_script_filter_is_wired() -> None:
 
     objects = {obj["uid"]: obj for obj in workflow["objects"]}
     script_filter = next(
-        obj for obj in workflow["objects"] if obj["type"] == "alfred.workflow.input.scriptfilter"
+        obj
+        for obj in workflow["objects"]
+        if obj["type"] == "alfred.workflow.input.scriptfilter" and obj["config"]["keyword"] == "oc"
     )
 
     assert script_filter["config"]["keyword"] == "oc"
@@ -65,3 +67,29 @@ def test_user_configuration_variables_are_unique() -> None:
     variables = [item["variable"] for item in workflow["userconfigurationconfig"]]
     assert len(variables) == len(set(variables))
     assert {"python_version", "emacsclient_path", "org_capture_cache_seconds"} <= set(variables)
+
+
+def test_dynamic_agenda_script_filter_is_wired() -> None:
+    with (WORKFLOW_ROOT / "info.plist").open("rb") as handle:
+        workflow = plistlib.load(handle)
+
+    objects = {obj["uid"]: obj for obj in workflow["objects"]}
+    agenda = next(
+        obj
+        for obj in workflow["objects"]
+        if obj["type"] == "alfred.workflow.input.scriptfilter" and obj["config"]["keyword"] == "oa"
+    )
+    assert agenda["config"]["scriptfile"] == "./scripts/filter-agenda.sh"
+    assert agenda["config"]["alfredfiltersresults"] is False
+    assert agenda["config"]["withspace"] is True
+    action = objects[workflow["connections"][agenda["uid"]][0]["destinationuid"]]
+    assert action["config"]["scriptfile"] == "./scripts/emacs-agenda.sh"
+    notification = objects[workflow["connections"][action["uid"]][0]["destinationuid"]]
+    assert notification["type"] == "alfred.workflow.output.notification"
+    assert notification["config"]["title"] == "Org agenda"
+    for obj in (agenda, action):
+        assert (WORKFLOW_ROOT / obj["config"]["scriptfile"]).is_file()
+    assert (WORKFLOW_ROOT / "emacs" / "org_agenda_alfred.el").is_file()
+    assert "org_agenda_cache_seconds" in {
+        entry["variable"] for entry in workflow["userconfigurationconfig"]
+    }

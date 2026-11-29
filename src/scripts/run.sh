@@ -13,9 +13,9 @@ else
 fi
 
 case "$mode" in
-  todo|note|inspiration|filter|emacs-capture) ;;
+  todo|note|inspiration|filter|emacs-capture|agenda-filter|emacs-agenda) ;;
   *)
-    echo "usage: $0 {todo|note|inspiration|filter|emacs-capture} [text]" >&2
+    echo "usage: $0 {todo|note|inspiration|filter|emacs-capture|agenda-filter|emacs-agenda} [text]" >&2
     exit 64
     ;;
 esac
@@ -82,6 +82,12 @@ case "$mode" in
     ;;
   filter)
     run_module org_mode_capture.script_filter "$@"
+    ;;
+  agenda-filter)
+    run_module org_mode_capture.agenda_filter "$@"
+    ;;
+  emacs-agenda)
+    run_module org_mode_capture.emacs_agenda "$@"
     ;;
   emacs-capture)
     run_module org_mode_capture.emacs_capture "$@"
